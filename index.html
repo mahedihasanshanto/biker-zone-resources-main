@@ -20,34 +20,63 @@
 </head>
   <body class="font-poppins">
     <!--  heder section  -->
-      <header>
-  <nav class="shadow-md fixed top-0 left-0 w-full z-50 bg-white">
-    <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
-      
-      <!-- Left side: Logo -->
-      <div class="flex items-center space-x-2">
-        <img src="https://img.icons8.com/ios-filled/50/FF7F50/motorcycle.png" 
-             alt="Bike Dekho Logo" class="h-5 w-5">
-        <span class="text-2xl font-bold">Bike Dekho</span>
-      </div>
+     <!-- Header -->
+  <header>
+    <nav class="shadow-md fixed top-0 left-0 w-full z-50 bg-base-100">
+      <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <img src="https://img.icons8.com/ios-filled/50/FF7F50/motorcycle.png" 
+               alt="Bike Logo" class="h-6 w-6">
+          <span class="text-2xl font-bold">Bike Zone</span>
+        </div>
 
-      <!-- Right side: Menu + Button -->
-      <div class="flex items-center space-x-6 font-bold">
-        <a href="#" class="text-gray-700 no-underline hover:text-orange-600">Home</a>
-        <a href="#" class="text-gray-700 no-underline hover:text-orange-600">Shop</a>
-        <a href="#" class="text-gray-700 no-underline hover:text-orange-600">New</a>
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8 font-bold">
+          <a href="#" class="text-base-content hover:text-orange-600">Home</a>
+          <a href="#" class="text-base-content hover:text-orange-600">Shop</a>
+          <a href="#" class="text-base-content hover:text-orange-600">New</a>
+          <a href="#"
+             class="px-4 py-2 bg-orange-400 text-white rounded-lg hover:bg-orange-600 transition no-underline">
+            Login
+          </a>
 
-        <!-- Login Button -->
-        <a href="#"
-           class="px-4 py-2 bg-orange-400 text-white rounded-lg hover:bg-orange-600 transition no-underline">
-          Login
-        </a>
+          <!-- Theme Toggle -->
+          <label class="swap swap-rotate">
+          <input type="checkbox" value="synthwave" class="toggle theme-controller" />
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden">
+          <div class="dropdown dropdown-end">
+            <label tabindex="0" class="btn btn-ghost">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </label>
+            <ul tabindex="0"
+              class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52 font-bold">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">New</a></li>
+              <li><a href="#">Login</a></li>
+              <li>
+                <!-- Theme Toggle inside dropdown -->
+                <label class="swap swap-rotate">
+                  <input type="checkbox" value="synthwave" class="toggle theme-controller" />
+                </label>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
-    </div>
-  </nav>
-</header>
+    </nav>
+  </header>
 <!-- section one -->
-<section class="p-10 mt-20">
+<section class=" mt-24">
 
   <div class="carousel w-full">
 
@@ -81,7 +110,7 @@
     </div>
 
     <!-- slide-2 -->
-    <div id="slide2" class="carousel-item relative w-full bg-[#F8AB98]  ">
+    <div id="slide2" class="carousel-item relative w-full bg-[#bb9991]  ">
       <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-between px-6 lg:px-16 h-[500px] lg:h-[600px]">
 
         <!-- text container -->
@@ -110,7 +139,7 @@
     </div>
 
     <!-- slide-3 -->
-    <div id="slide3" class="carousel-item relative w-full bg-[#F8AB98]  ">
+    <div id="slide3" class="carousel-item relative w-full bg-[#C4C4C4]  ">
       <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-between px-6 lg:px-16 h-[500px] lg:h-[600px]">
 
         <!-- text container -->

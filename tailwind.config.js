@@ -8,5 +8,8 @@ export default {
       },
     },
   },
-  plugins: [],
+  plugins: [daisyui],
+  daisyui: {
+        themes: ["light", "dark"], 
 } 
+}
